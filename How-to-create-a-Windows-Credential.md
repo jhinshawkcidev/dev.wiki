@@ -11,4 +11,5 @@
 7. Click "Save"
 
 > Internet or network address is your Tenant SharePoint Site
+
 > User Name should have the ".onmicrosoft.com" domain
